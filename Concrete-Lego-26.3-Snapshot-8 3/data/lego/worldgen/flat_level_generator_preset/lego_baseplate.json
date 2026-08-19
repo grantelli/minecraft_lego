@@ -1,0 +1,27 @@
+{
+  "display": "minecraft:green_concrete",
+  "settings": {
+    "biome": "lego:baseplate",
+    "features": true,
+    "lakes": false,
+    "layers": [
+      {
+        "block": "minecraft:bedrock",
+        "height": 1
+      },
+      {
+        "block": "minecraft:stone",
+        "height": 61
+      },
+      {
+        "block": "minecraft:dirt",
+        "height": 2
+      },
+      {
+        "block": "minecraft:green_concrete",
+        "height": 1
+      }
+    ],
+    "structure_overrides": []
+  }
+}

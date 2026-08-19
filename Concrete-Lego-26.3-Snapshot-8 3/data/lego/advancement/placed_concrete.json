@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "placed_concrete": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "#lego:concrete"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "lego:placed"
+  }
+}

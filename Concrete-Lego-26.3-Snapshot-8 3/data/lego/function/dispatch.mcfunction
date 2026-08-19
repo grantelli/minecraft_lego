@@ -1,0 +1,16 @@
+execute if block ~ ~ ~ minecraft:white_concrete run function lego:snap {color:"white"}
+execute if block ~ ~ ~ minecraft:orange_concrete run function lego:snap {color:"orange"}
+execute if block ~ ~ ~ minecraft:magenta_concrete run function lego:snap {color:"magenta"}
+execute if block ~ ~ ~ minecraft:light_blue_concrete run function lego:snap {color:"light_blue"}
+execute if block ~ ~ ~ minecraft:yellow_concrete run function lego:snap {color:"yellow"}
+execute if block ~ ~ ~ minecraft:lime_concrete run function lego:snap {color:"lime"}
+execute if block ~ ~ ~ minecraft:pink_concrete run function lego:snap {color:"pink"}
+execute if block ~ ~ ~ minecraft:gray_concrete run function lego:snap {color:"gray"}
+execute if block ~ ~ ~ minecraft:light_gray_concrete run function lego:snap {color:"light_gray"}
+execute if block ~ ~ ~ minecraft:cyan_concrete run function lego:snap {color:"cyan"}
+execute if block ~ ~ ~ minecraft:purple_concrete run function lego:snap {color:"purple"}
+execute if block ~ ~ ~ minecraft:blue_concrete run function lego:snap {color:"blue"}
+execute if block ~ ~ ~ minecraft:brown_concrete run function lego:snap {color:"brown"}
+execute if block ~ ~ ~ minecraft:green_concrete run function lego:snap {color:"green"}
+execute if block ~ ~ ~ minecraft:red_concrete run function lego:snap {color:"red"}
+execute if block ~ ~ ~ minecraft:black_concrete run function lego:snap {color:"black"}

@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "LEGO concrete stair building mechanic for 26.3 Snapshot 8",
+    "min_format": [116, 0],
+    "max_format": [116, 0]
+  }
+}
